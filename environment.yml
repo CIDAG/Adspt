@@ -1,0 +1,11 @@
+channels:
+  - defaults
+dependencies:
+  - python
+  - pandas
+  - numpy
+  - matplotlib
+  - scikit-learn
+  - pytorch
+  - conda-forge::ase
+  - conda-forge::dscribe
