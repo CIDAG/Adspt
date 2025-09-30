@@ -215,9 +215,9 @@ python3 adspt.py predict binaries/trained_mlp.bin synthetic/convert_features.csv
 
 **NOTE:** Serialized binaries are sensitive to library versions. Here are the recommended versions:
 
-- **pytorch:     ** 2.1.0
-- **python:      ** 3.11.4
-- **pandas:      ** 1.5.3
+- **pytorch:** 2.1.0
+- **python:** 3.11.4
+- **pandas:** 1.5.3
 - **scikit-learn:** 1.2.2
-- **ase:         ** 3.22.1
-- **dscribe:     ** 2.0.0
+- **ase:** 3.22.1
+- **dscribe:** 2.0.0
