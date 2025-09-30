@@ -18,7 +18,7 @@ dependencies:
 ```
 
 To automatically install the dependencies with **anaconda**, run:
-```sh
+```
 conda env create -f environment.yml -n adspt
 ```
 
@@ -38,7 +38,7 @@ The program contains 4 modules: `build_dataset`, `train`, `predict`, `convert`
 **Description:** Build training dataset from a folder.
 
 **Syntax:**
-```sh
+```
 python3 adspt.py build_dataset [-h] [--dspath DS_PATH] [--testpct TEST_PCT] [--rmcorr RM_CORR] [--delpospes] {fhi-aims,vasp} {cm,cutcm,soap,cutsoap,spsoap,aasoap,mbtr,lmbtr,acsf} systems_folder output_folder
 
 positional arguments:
@@ -111,7 +111,7 @@ where each folder contains the corresponding `aims.out` file.
 **Description:** Trains ML models and predicts Potential Energy Surface (PES)
 
 **Syntax:**
-```sh
+```
 python3 adspt.py train [-h] [--hppath HP_PATH] [--scaledata] {linear,krr,mlp} features_path property_path output_folder
 
 positional arguments:
@@ -143,7 +143,7 @@ predictor algorithm.
 
 A typical MLP setup file would look something like:
 ```json
-DEFAULT_MLP_SETTINGS = {
+{
     "network": {
         "hidden_layers": [24, 12, 6],
         "activation_fn": "ReLU",
@@ -167,7 +167,7 @@ DEFAULT_MLP_SETTINGS = {
 **Description:** Predict Potential Energy Surface (PES) using a trained ML model
 
 **Syntax:**
-```sh
+```
 python3 adspt.py predict [-h] trained_model_file features_file scaler_path output_path
 
 positional arguments:
@@ -185,7 +185,7 @@ options:
 **Description:** Convert new data to ML-friendly format
 
 **Syntax:**
-```sh
+```
 python3 adspt.py convert [-h] systems_folder output_folder descriptor
 
 positional arguments:
@@ -209,7 +209,7 @@ Contains four folders:
 - **synthetic\_data:** synthetic dataset generated to assess the model's real-world performance.
 
 With these files, only the **predict** part of the pipeline is needed to reproduce most of the results, e.g.:
-```sh
+```
 python3 adspt.py predict binaries/trained_mlp.bin synthetic/convert_features.csv binaries/trained_scaler.bin output_folder
 ```
 
